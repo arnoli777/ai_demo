@@ -1,0 +1,3 @@
+这是示例文件2
+包含不同的内容
+用于测试文件编辑功能MCP_dddaaabbbdddcccMCP_
