@@ -1,0 +1,12 @@
+# 忽略模型和数据
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.npz
+*.npy
+data/
+results/
+result/
+models
+__pycache__/
